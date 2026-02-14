@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | B1's Football Store</title>
+    <style>
+        /* Full page football stadium background */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://pixabay.com/get/ge7339e8bf3d1eb1e534d1bcfc2eceadab0bfbc6c4b75e15ff27b8de9c1395e28a0d1e44f439bbd78addce99c4a80ccb30_1920.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.7);
+        }
+
+        header h1 {
+            color: #ffcc00;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        /* Register card */
+        .register-wrapper {
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .register-box {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 50px 40px;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 420px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+            border: 2px solid #ffcc00;
+            text-align: center;
+        }
+
+        .register-box h2 {
+            color: #ffcc00;
+            margin-bottom: 30px;
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        .register-box input {
+            width: 100%;
+            padding: 14px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 30px;
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+            font-size: 15px;
+        }
+
+        .register-box input::placeholder {
+            color: #ccc;
+        }
+
+        .register-box button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #ffcc00, #ff8800);
+            color: #000;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .register-box button:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #ffb300, #ff7500);
+        }
+
+        .register-links {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .register-links a {
+            color: #ffcc00;
+        }
+
+        .register-links a:hover {
+            text-decoration: underline;
+            color: #fff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0,0,0,0.7);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>B1's Football Store</h1>
+    <nav>
+        <a href="login.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="index.html">Login</a>
+    </nav>
+</header>
+
+<div class="register-wrapper">
+    <div class="register-box">
+        <h2>Register ⚽</h2>
+        <form onsubmit="registerUser(event)">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <input type="password" placeholder="Confirm Password" required>
+            <button type="submit">Register</button>
+        </form>
+
+        <div class="register-links">
+            <p>Already have an account? <a href="index.html">Login Here</a></p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 B1's Football Store. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function registerUser(e) {
+        e.preventDefault();
+        alert("Registration successful! Redirecting to home page...");
+        window.location.href = "login.html"; 
+    }
+</script>
+
+</body>
+</html>
+

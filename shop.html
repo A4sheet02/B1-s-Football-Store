@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shop – B1's Football Store</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* ===== SHOP HERO ===== */
+.shop-hero {
+    height: 45vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.shop-hero h2 {
+    font-size: 48px;
+    color: #ffcc00;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #ffcc00;
+    letter-spacing: 2px;
+}
+
+/* ===== PRODUCT CARD IMPROVEMENTS ===== */
+.card {
+    background: rgba(0,0,0,0.75);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.4s ease;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(255,204,0,0.4);
+    border-color: #ffcc00;
+}
+
+.card img {
+    background: #fff;
+    padding: 20px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.price {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+/* ===== BUTTON STYLE ===== */
+.btn {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* ===== PRODUCTS GRID SPACING ===== */
+.products {
+    margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>B1's Football Store</h1>
+    <nav>
+        <a href="login.html">Home</a>
+        <a href="shop.html" style="color:#ffcc00;">Shop</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<div class="shop-hero">
+    <h2>Official Football Gear</h2>
+</div>
+
+<div class="container">
+
+    <h3 class="section-title">Premium Collection</h3>
+
+    <div class="products">
+
+        <!-- PRODUCT 1 -->
+        <div class="card">
+            <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRXsRS0fWgMHKPP-AOnFY9Pftxyr9RcyDC4T_LnixQdY8GriI5xOCJ4NvU3-VijlcUdMBlCAAnXwSqxVyOb68YKjs9MuYt8mrBxpeSHfhYb94hauIRfG2yBWg" width="100px" height="10px" alt="Goalkeeper Gloves">
+            <h3>Goalkeeper Gloves</h3>
+            <p class="price">$39.99</p>
+            <a href="product3.html" class="btn">View Product</a>
+            
+        </div>
+
+
+        <!-- PRODUCT 2 -->
+        <div class="card">
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQAF72mgnNibXuF3E1-9yyu8YQi5Cr-NTw2IQwkQ89eWACP5JMedx97gak4i4qiGCW_wsUh0bWy_0su8N-9ApW1LW2YV7zllgqc5sJZULEp1Mc8Ezwm5ZsN" alt="Football Socks">
+            <h3>Football Socks</h3>
+            <p class="price">$49.99</p>
+            <a href="product4.html" class="btn">View Product</a>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 B1's Football Store. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+

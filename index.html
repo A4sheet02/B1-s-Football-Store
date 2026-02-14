@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login | B1's Football Store</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+    
+
+
+
+body {
+    margin: 0;
+    animation: pageFade 0.8s ease-in-out;
+    font-family: Arial, sans-serif;
+   {
+    background: url("https://i.pinimg.com/736x/a2/73/28/a27328acfe675625fe63071d386bb756.jpg") no-repeat center center/cover;
+    background‑attachment: fixed;
+    
+}
+     {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5); 
+    pointer-events: none;
+}
+
+}
+
+@keyframes pageFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+.login-wrapper {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.soccer-ball {
+    width: 80px;
+    height: 80px;
+    background: url('https://upload.wikimedia.org/wikipedia/commons/d/d3/Soccerball.svg') no-repeat center/contain;
+    position: absolute;
+    bottom: -100px; 
+    left: -100px;
+    animation: rollIn 1.2s ease-out forwards;
+    z-index: 5;
+}
+
+@keyframes rollIn {
+    0% { }
+    60% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(250px, -200px) rotate(720deg);
+        opacity: 1;
+    }
+} 
+.logo-animation {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.logo-animation h1 {
+    font-size: 2.8rem;
+    color: #ffcc00;
+    font-weight: 900;
+    letter-spacing: 2px;
+    opacity: 0;
+    animation: popIn 1.4s ease forwards;
+}
+
+.logo-animation h1 span {
+    display: inline-block;
+    transform: translateY(-60px) rotate(-15deg);
+    opacity: 0;
+    animation: kickIn 1.4s ease forwards;
+    animation-delay: 0.3s;
+}
+
+@keyframes popIn {
+    to { opacity: 1; }
+}
+
+@keyframes kickIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-80px) rotate(-30deg);
+    }
+    60% {
+        opacity: 1;
+        transform: translateY(10px) rotate(5deg);
+    }
+    100% {
+        transform: translateY(0) rotate(0);
+    }
+}
+
+.login-box {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 50px 40px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    border: 2px solid #ffcc00;
+    text-align: center;
+
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 0.9s ease forwards;
+    animation-delay: 1.2s;
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-box h2 {
+    color: #ffcc00;
+    margin-bottom: 30px;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    font-size: 15px;
+}
+
+.login-box input::placeholder {
+    color: #ccc;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ffcc00, #ff8800);
+    color: #000;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-box button:hover {
+    transform: scale(1.05);
+}
+
+.login-links {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-links a {
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+.login-links a:hover {
+    text-decoration: underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>B1's Football Store</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html" style="color:#ffcc00;">Login</a>
+    </nav>
+</header>
+
+<div class="login-wrapper">
+>
+    <div class="soccer-ball"></div>
+
+  
+    
+    <div class="logo-animation">
+        <h1>B1’S Football Store</h1>
+    </div>
+
+    
+    <div class="login-box">
+
+        <h2>Member Login ⚽</h2>
+
+        <form action="index.html">
+            <input type="email" placeholder="Enter your email" required>
+            <input type="password" placeholder="Enter your password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <div class="login-links">
+            <p><a href="#">Forgot Password?</a></p>
+            <p>Don't have an account? <a href="register.html">Register</a></p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 B1's Football Store. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
